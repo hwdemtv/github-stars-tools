@@ -1,0 +1,525 @@
+{
+  "tag_system": {
+    "ai-agent": "AI Agent / 自主代理",
+    "llm-api": "LLM / API / 模型服务",
+    "ai-video": "AI 视频 / 数字人",
+    "ai-image": "AI 图像生成",
+    "content-creation": "内容创作工具",
+    "wechat": "微信生态",
+    "automation": "自动化 / 爬虫",
+    "dev-tools": "开发工具",
+    "knowledge-mgmt": "知识管理",
+    "⭐mega": "10万+ stars 顶级项目",
+    "⭐hot": "5-10万 stars 热门项目",
+    "⭐rising": "快速增长项目",
+    "💎gem": "隐藏宝藏项目",
+    "lang:python": "Python 项目",
+    "lang:typescript": "TypeScript 项目",
+    "lang:rust": "Rust 项目",
+    "lang:go": "Go 项目",
+    "status:active": "活跃维护中",
+    "status:archived": "已归档",
+    "status:stale": "长期无更新",
+    "self-host": "可自托管",
+    "no-code": "无代码/低代码",
+    "open-core": "开源核心模式"
+  },
+  "project_tags": {
+    "openclaw/openclaw": [
+      "ai-agent",
+      "⭐mega",
+      "self-host",
+      "lang:typescript"
+    ],
+    "cline/cline": [
+      "ai-agent",
+      "⭐hot",
+      "lang:typescript"
+    ],
+    "FoundationAgents/OpenManus": [
+      "ai-agent",
+      "⭐hot",
+      "lang:python",
+      "self-host"
+    ],
+    "lobehub/lobehub": [
+      "ai-agent",
+      "⭐hot",
+      "lang:typescript"
+    ],
+    "khoj-ai/khoj": [
+      "ai-agent",
+      "⭐rising",
+      "lang:python",
+      "self-host"
+    ],
+    "ChromeDevTools/chrome-devtools-mcp": [
+      "ai-agent",
+      "lang:typescript"
+    ],
+    "Fosowl/agenticSeek": [
+      "ai-agent",
+      "lang:python",
+      "self-host",
+      "💎gem"
+    ],
+    "zai-org/Open-AutoGLM": [
+      "ai-agent",
+      "lang:python"
+    ],
+    "camel-ai/owl": [
+      "ai-agent",
+      "lang:python"
+    ],
+    "666ghj/BettaFish": [
+      "ai-agent",
+      "lang:python"
+    ],
+    "AstrBotDevs/AstrBot": [
+      "ai-agent",
+      "lang:python",
+      "self-host"
+    ],
+    "xtekky/gpt4free": [
+      "llm-api",
+      "⭐hot",
+      "lang:python",
+      "self-host"
+    ],
+    "songquanpeng/one-api": [
+      "llm-api",
+      "self-host",
+      "lang:javascript"
+    ],
+    "QuantumNous/new-api": [
+      "llm-api",
+      "self-host",
+      "lang:go"
+    ],
+    "LLM-Red-Team/deepseek-free-api": [
+      "llm-api",
+      "lang:typescript"
+    ],
+    "HanaokaYuzu/Gemini-API": [
+      "llm-api",
+      "lang:python"
+    ],
+    "LLM-Red-Team/jimeng-free-api": [
+      "llm-api",
+      "lang:typescript",
+      "status:archived"
+    ],
+    "WEIFENG2333/VideoCaptioner": [
+      "ai-video",
+      "lang:python",
+      "💎gem"
+    ],
+    "lipku/LiveTalking": [
+      "ai-video",
+      "lang:python",
+      "self-host"
+    ],
+    "saturndec/waoowaoo": [
+      "ai-video",
+      "lang:typescript",
+      "💎gem"
+    ],
+    "MemeCalculate/moyin-creator": [
+      "ai-video",
+      "lang:typescript",
+      "💎gem"
+    ],
+    "kleinlee/DH_live": [
+      "ai-video",
+      "lang:python",
+      "self-host"
+    ],
+    "chn-lee-yumi/MaterialSearch": [
+      "ai-video",
+      "lang:html",
+      "💎gem",
+      "self-host"
+    ],
+    "ZHO-ZHO-ZHO/ComfyUI-Workflows-ZHO": [
+      "ai-image",
+      "self-host"
+    ],
+    "yolain/ComfyUI-Yolain-Workflows": [
+      "ai-image",
+      "self-host"
+    ],
+    "obsidian-digital-garden": [
+      "content-creation",
+      "lang:typescript"
+    ],
+    "secure-77/Perlite": [
+      "content-creation",
+      "lang:css",
+      "self-host"
+    ],
+    "reuseman/flashcards-obsidian": [
+      "content-creation",
+      "lang:typescript",
+      "status:stale"
+    ],
+    "xigua222/ObShare": [
+      "content-creation",
+      "lang:typescript"
+    ],
+    "wangrongding/wechat-bot": [
+      "wechat",
+      "lang:javascript",
+      "self-host"
+    ],
+    "wechatsync/Wechatsync": [
+      "wechat",
+      "lang:typescript"
+    ],
+    "WeChatPadPro/WeChatPadPro": [
+      "wechat",
+      "self-host"
+    ],
+    "freestylefly/openclaw-wechat": [
+      "wechat",
+      "lang:typescript"
+    ],
+    "geekjourneyx/md2wechat-skill": [
+      "wechat",
+      "lang:go"
+    ],
+    "oaker-io/wewrite": [
+      "wechat",
+      "lang:python"
+    ],
+    "rachelos/we-mp-rss": [
+      "wechat",
+      "lang:python",
+      "💎gem"
+    ],
+    "NaiboWang/EasySpider": [
+      "automation",
+      "⭐hot",
+      "lang:javascript",
+      "no-code"
+    ],
+    "JoeanAmier/XHS-Downloader": [
+      "automation",
+      "lang:python"
+    ],
+    "BetaStreetOmnis/xhs_ai_publisher": [
+      "automation",
+      "wechat",
+      "lang:python"
+    ],
+    "521xueweihan/HelloGitHub": [
+      "dev-tools",
+      "⭐mega"
+    ],
+    "macrozheng/mall": [
+      "dev-tools",
+      "⭐hot",
+      "lang:java"
+    ],
+    "1c7/chinese-independent-developer": [
+      "dev-tools"
+    ],
+    "HeyPuter/puter": [
+      "dev-tools",
+      "⭐rising",
+      "lang:javascript",
+      "self-host"
+    ],
+    "CapSoftware/Cap": [
+      "dev-tools",
+      "lang:typescript"
+    ],
+    "xushengfeng/eSearch": [
+      "dev-tools",
+      "lang:typescript"
+    ],
+    "AppFlowy-IO/AppFlowy": [
+      "knowledge-mgmt",
+      "⭐hot",
+      "lang:dart",
+      "self-host"
+    ],
+    "RSSNext/Folo": [
+      "knowledge-mgmt",
+      "⭐rising",
+      "lang:typescript",
+      "self-host"
+    ],
+    "jackyzha0/quartz": [
+      "knowledge-mgmt",
+      "lang:typescript",
+      "self-host"
+    ],
+    "appdev/siyuan-unlock": [
+      "knowledge-mgmt",
+      "lang:typescript",
+      "self-host"
+    ],
+    "sindresorhus/awesome": [
+      "⭐mega"
+    ],
+    "practical-tutorials/project-based-learning": [
+      "⭐mega"
+    ],
+    "peng-zhihui/Dummy-Robot": [
+      "lang:c"
+    ],
+    "LonamiWebs/Telethon": [
+      "lang:python"
+    ],
+    "evanSpendlove/MarkdownToWord": [
+      "lang:python"
+    ],
+    "helloxz/zurl": [
+      "lang:typescript"
+    ],
+    "SMNETSTUDIO/Groq2API": [
+      "lang:go",
+      "llm-api"
+    ],
+    "vnt-dev/vnt": [
+      "lang:typescript"
+    ],
+    "cloud-1104/RagFlowAndOllama": [
+      "lang:python"
+    ],
+    "marshallrichards/ClawPhone": [
+      "lang:python"
+    ],
+    "farion1231/cc-switch": [
+      "lang:rust"
+    ],
+    "yzz05220-rgb/openscreen-chinese": [
+      "lang:typescript"
+    ],
+    "tonyqinatcmu/SlideBot-AI": [
+      "ai-agent"
+    ],
+    "langbot-app/LangBot": [
+      "lang:python",
+      "ai-agent"
+    ],
+    "TarsLab/obsidian-tars": [
+      "lang:typescript"
+    ],
+    "leaperone/MultiPost-Extension": [
+      "lang:typescript"
+    ],
+    "oleeskild/obsidian-digital-garden": [
+      "lang:typescript"
+    ],
+    "slopus/happy": [
+      "lang:typescript"
+    ],
+    "Wsine/feishu2md": [
+      "lang:python"
+    ],
+    "jxxghp/MoviePilot": [
+      "lang:python"
+    ],
+    "heyitsnoah/claudesidian": [
+      "llm-api"
+    ],
+    "YILS-LIN/short-video-factory": [
+      "lang:typescript",
+      "ai-video"
+    ],
+    "xpzouying/xiaohongshu-mcp": [
+      "lang:typescript"
+    ],
+    "echonoshy/cgft-llm": [
+      "llm-api"
+    ],
+    "Hammer1/cozeworkflows": [
+      "lang:typescript"
+    ],
+    "lid664951-crypto/Cap": [
+      "lang:typescript"
+    ],
+    "taozhiyu/yourls-translation-zh_CN": [
+      "lang:python"
+    ],
+    "jixiaozhong/Sonic": [
+      "lang:python"
+    ],
+    "golutra/golutra": [
+      "lang:go"
+    ],
+    "hxz393/BaiduPanFilesTransfers": [
+      "lang:python"
+    ],
+    "justlovemaki/AIClient-2-API": [
+      "llm-api"
+    ],
+    "xiamuceer-j/MuMuAINovel": [
+      "lang:python"
+    ],
+    "su-kaka/gcli2api": [
+      "lang:python",
+      "llm-api"
+    ],
+    "shaxiu/XianyuAutoAgent": [
+      "lang:python",
+      "ai-agent"
+    ],
+    "IceWhaleTech/CasaOS": [
+      "lang:go"
+    ],
+    "ItzCrazyKns/Vane": [
+      "lang:typescript"
+    ],
+    "yakami129/VirtualWife": [
+      "lang:python"
+    ],
+    "MyEMS/myems": [
+      "lang:python"
+    ],
+    "nashsu/FreeAskInternet": [
+      "lang:python"
+    ],
+    "pbeenigg/LittleCrawler": [
+      "lang:python"
+    ],
+    "badrisnarayanan/antigravity-claude-proxy": [
+      "llm-api"
+    ],
+    "git-jiadong/wechatDataBackup": [
+      "lang:typescript",
+      "wechat"
+    ],
+    "alwxkxk/soft-and-hard": [
+      "lang:typescript"
+    ],
+    "openp2p-cn/openp2p": [
+      "lang:go"
+    ],
+    "TibixDev/winboat": [
+      "lang:typescript"
+    ],
+    "JimLiu/baoyu-skills": [
+      "lang:typescript"
+    ],
+    "ali-vilab/ACE_plus": [
+      "lang:python"
+    ],
+    "LizardByte/Sunshine": [
+      "lang:go"
+    ],
+    "MuShibo/Micro-Wheeled_leg-Robot": [
+      "lang:go",
+      "ai-agent"
+    ],
+    "aiwaves-cn/RecurrentGPT": [
+      "lang:python",
+      "llm-api"
+    ],
+    "nirui/sshwifty": [
+      "lang:rust"
+    ],
+    "Wei-Shaw/sub2api": [
+      "lang:go",
+      "llm-api"
+    ],
+    "Snouzy/workout-cool": [
+      "lang:typescript"
+    ],
+    "xmac888/feishu-to-obsidian": [
+      "lang:python"
+    ],
+    "360PB/PanHub": [
+      "lang:python"
+    ],
+    "xiaopujun/light-chaser": [
+      "lang:typescript"
+    ],
+    "nashsu/opencli-rs": [
+      "lang:rust"
+    ],
+    "lbjlaq/Antigravity-Manager": [
+      "lang:rust"
+    ],
+    "ArcReel/ArcReel": [
+      "lang:python"
+    ],
+    "smthemex/ComfyUI_Sonic": [
+      "lang:python"
+    ],
+    "yikart/AiToEarn": [
+      "lang:typescript"
+    ],
+    "infiolab/infio-copilot": [
+      "lang:typescript"
+    ],
+    "Asabeneh/30-Days-Of-Python": [
+      "lang:python"
+    ],
+    "mg-chao/snow-shot": [
+      "lang:typescript"
+    ],
+    "HisMax/RedInk": [
+      "lang:python"
+    ],
+    "aledipa/Free-GPT4-WEB-API": [
+      "lang:python",
+      "llm-api"
+    ],
+    "forthespada/CS-Books": [
+      "lang:python"
+    ],
+    "1Remote/1Remote": [
+      "lang:python"
+    ],
+    "linshenkx/prompt-optimizer": [
+      "lang:typescript"
+    ],
+    "Lapis0x0/obsidian-yolo": [
+      "lang:typescript",
+      "llm-api"
+    ],
+    "wwwzhouhui/dify-for-dsl": [
+      "lang:python"
+    ],
+    "yisier/nps": [
+      "lang:python"
+    ],
+    "OpenSPG/KAG": [
+      "lang:python"
+    ],
+    "memfreeme/memfree": [
+      "lang:typescript"
+    ]
+  },
+  "stats": {
+    "ai-agent": 15,
+    "⭐mega": 4,
+    "self-host": 21,
+    "lang:typescript": 42,
+    "⭐hot": 7,
+    "lang:python": 47,
+    "⭐rising": 3,
+    "💎gem": 6,
+    "llm-api": 16,
+    "lang:javascript": 4,
+    "lang:go": 9,
+    "status:archived": 1,
+    "ai-video": 7,
+    "lang:html": 1,
+    "ai-image": 2,
+    "content-creation": 4,
+    "lang:css": 1,
+    "status:stale": 1,
+    "wechat": 9,
+    "automation": 3,
+    "no-code": 1,
+    "dev-tools": 6,
+    "lang:java": 1,
+    "knowledge-mgmt": 4,
+    "lang:dart": 1,
+    "lang:c": 1,
+    "lang:rust": 4
+  }
+}

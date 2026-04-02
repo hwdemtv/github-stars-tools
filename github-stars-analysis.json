@@ -1,0 +1,69 @@
+{
+  "meta": {
+    "user": "hwdemtv",
+    "total": 155,
+    "generated_at": "2026-04-02"
+  },
+  "top_tier": {
+    "mega": [
+      {"name": "awesome", "stars": 449962, "category": "资源聚合"},
+      {"name": "openclaw", "stars": 340620, "category": "AI Agent"},
+      {"name": "project-based-learning", "stars": 261956, "category": "学习资源"},
+      {"name": "HelloGitHub", "stars": 147916, "category": "资源聚合"}
+    ],
+    "hot": [
+      {"name": "mall", "stars": 83260, "category": "电商系统"},
+      {"name": "lobehub", "stars": 74482, "category": "AI Agent"},
+      {"name": "AppFlowy", "stars": 68865, "category": "知识管理"},
+      {"name": "gpt4free", "stars": 65945, "category": "LLM/API"},
+      {"name": "cline", "stars": 59632, "category": "AI Agent"},
+      {"name": "OpenManus", "stars": 55550, "category": "AI Agent"}
+    ]
+  },
+  "by_intent": {
+    "ai_agent": [
+      "openclaw", "cline", "OpenManus", "lobehub", "khoj", 
+      "chrome-devtools-mcp", "AstrBot", "agenticSeek", "Open-AutoGLM"
+    ],
+    "llm_infra": [
+      "gpt4free", "one-api", "new-api", "deepseek-free-api",
+      "Gemini-API", "jimeng-free-api"
+    ],
+    "content_creation": [
+      "VideoCaptioner", "LiveTalking", "waoowaoo", "moyin-creator",
+      "ComfyUI-Workflows-ZHO", "short-video-factory"
+    ],
+    "wechat_ecosystem": [
+      "wechat-bot", "Wechatsync", "WeChatPadPro", "openclaw-wechat",
+      "md2wechat-skill", "wewrite", "we-mp-rss"
+    ],
+    "automation": [
+      "EasySpider", "XHS-Downloader", "LittleCrawler", "MultiPost-Extension"
+    ],
+    "knowledge_mgmt": [
+      "AppFlowy", "obsidian-digital-garden", "quartz", "siyuan-unlock"
+    ]
+  },
+  "by_language": {
+    "python": 58,
+    "typescript": 39,
+    "java": 7,
+    "go": 9,
+    "rust": 5,
+    "cpp": 6
+  },
+  "hidden_gems": [
+    {"name": "waoowaoo", "potential": "AI影视生产"},
+    {"name": "moyin-creator", "potential": "Seedance 2.0支持"},
+    {"name": "MaterialSearch", "potential": "本地素材语义搜索"},
+    {"name": "ArcReel", "potential": "小说转视频全流程"},
+    {"name": "agenticSeek", "potential": "本地Manus替代"}
+  ],
+  "insights": [
+    "AI Agent 领域高度集中，符合自动化执行趋势",
+    "Python + TypeScript 双栈覆盖 AI + 工具开发",
+    "微信生态项目丰富，内容分发渠道完整",
+    "多平台发布工具成熟，支持一键分发",
+    "本地化/开源替代方案优先（gpt4free, agenticSeek）"
+  ]
+}
